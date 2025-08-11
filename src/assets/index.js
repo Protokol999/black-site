@@ -1,0 +1,12 @@
+export { default as blob } from './blob.svg';
+export { default as blue } from './blue.svg';
+export { default as div } from './div.svg';
+export { default as exchange } from './exchange.svg';
+export { default as icons } from './icons.svg';
+export { default as left } from './left.svg';
+export { default as leftf } from './leftf.svg';
+export { default as logo } from './logo-light.svg';
+export { default as mena } from './mena.svg';
+export { default as near } from './near.svg';
+export { default as right } from './right.svg';
+export { default as solana } from './solana.svg';

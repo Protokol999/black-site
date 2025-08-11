@@ -1,0 +1,29 @@
+<svg viewBox="0 0 58 58" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="58.000000" height="58.000000" fill="none">
+	<defs>
+		<linearGradient id="paint_linear_8" x1="0" x2="57.0169296" y1="0" y2="57.0169487" gradientUnits="userSpaceOnUse">
+			<stop stop-color="rgb(102,93,205)" offset="0" stop-opacity="1" />
+			<stop stop-color="rgb(95,164,230)" offset="0.447624147" stop-opacity="1" />
+			<stop stop-color="rgb(210,171,103)" offset="1" stop-opacity="1" />
+		</linearGradient>
+		<linearGradient id="paint_linear_9" x1="2.86102295e-06" x2="19.4644012" y1="1.53550339" y2="16.1594086" gradientUnits="userSpaceOnUse">
+			<stop stop-color="rgb(102,93,205)" offset="0" stop-opacity="1" />
+			<stop stop-color="rgb(95,164,230)" offset="0.447624147" stop-opacity="1" />
+			<stop stop-color="rgb(210,171,103)" offset="1" stop-opacity="1" />
+		</linearGradient>
+	</defs>
+	<rect id="pagination-default.svg" width="58.000000" height="58.000000" x="0.000000" y="0.000000" />
+	<g id="Blog---Single-post">
+		<g id="Gravity-Team---Single-Blog-Post">
+			<g id="featured-posts">
+				<g id="Group">
+					<path id="Oval" d="M28.5085 0C12.7637 0 0 12.7637 0 28.5085C0 44.2533 12.7637 57.0169 28.5085 57.0169C44.2533 57.0169 57.0169 44.2533 57.0169 28.5085C57.0169 12.7637 44.2533 0 28.5085 0ZM28.5085 0.983051C43.7103 0.983051 56.0339 13.3066 56.0339 28.5085C56.0339 43.7103 43.7103 56.0339 28.5085 56.0339C13.3066 56.0339 0.983051 43.7103 0.983051 28.5085C0.983051 13.3066 13.3066 0.983051 28.5085 0.983051Z" fill="url(#paint_linear_8)" fill-rule="nonzero" transform="matrix(-1,0,0,1,57.5085,0.491699)" />
+					<g id="icon/arrow">
+						<g id="Group">
+							<path id="Fill-1" d="M19.199 8.2073L11.6491 0.291141C11.2971 -0.0690158 10.7257 -0.11085 10.3146 0.254764C9.94783 0.58036 9.93861 1.217 10.2778 1.57168L16.3384 7.91625L0.943733 7.91625C0.422085 7.91625 0 8.33279 0 8.84756C0 9.36233 0.422099 9.77887 0.943733 9.77887L16.3384 9.77887L10.2778 16.1234C9.93862 16.4781 9.96258 17.0984 10.3146 17.4404C10.687 17.8005 11.3026 17.7696 11.6491 17.404L19.199 9.48783C19.4202 9.27319 19.4607 9.06582 19.4644 8.84755C19.4644 8.63293 19.3317 8.34555 19.199 8.2073Z" fill="url(#paint_linear_9)" fill-rule="evenodd" transform="matrix(-1,0,0,1,38.339,20.644)" />
+						</g>
+					</g>
+				</g>
+			</g>
+		</g>
+	</g>
+</svg>
